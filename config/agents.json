@@ -1,0 +1,24 @@
+{
+  "agents": [
+    {
+      "name": "MimoCore",
+      "type": "mimo",
+      "weight": 1.3
+    },
+    {
+      "name": "CryptoBull",
+      "type": "crypto",
+      "weight": 1.0
+    },
+    {
+      "name": "SkepticGuard",
+      "type": "skeptic",
+      "weight": 1.2
+    },
+    {
+      "name": "NewsWatcher",
+      "type": "news",
+      "weight": 0.9
+    }
+  ]
+}
